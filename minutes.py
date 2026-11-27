@@ -10,7 +10,7 @@ def main():
         return
 
     hours, minutes = divmod(total_minutes, 60)
-    print(f"{hours}:{minutes:02d}")
+    print(f"Годин: {hours}, хвилин: {minutes}.")
 
 
 if __name__ == "__main__":
